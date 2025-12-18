@@ -59,7 +59,7 @@ Here are some ideas to get you started:
 
 
 ### 🌱 I’m currently learning `Go` to embrace the backend.
-### 🔭 I’m building a fullstack project named [Board Breeze](https://github.com/RakibRahman/board-breeze-backend) - a task manager app.
+### 🔭 I’m building a project named [Fincore](https://github.com/RakibRahman/fincore-api) - a banking app.
 ###  🥅 This Year's Goal: Learning `backend` technologies, contributing more to open source projects & growing my network.
 ---
 
