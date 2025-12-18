@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 <!-- ![](https://readme-typing-svg.herokuapp.com?font=Montserrat&color=49D3DF&lines=I'm+a+Frontend+Developer;...Blogger;...Problem+Solver) -->
 
 
-<p>I’m a web developer who is impassioned about <strong>front-end</strong>.I love to craft <em>fun</em>  , <em>scalable</em> and <em>interactive</em> things with code.I also talk & write about those things on the internet.</p>
+<p>Software Engineer with 4+ years of experience specialising in building performant, accessible, and scalable web applications. I’m passionate about the React ecosystem, optimising user experiences, and building products that solve real-world problems. Currently expanding my expertise into backend development to build more robust end-to-end solutions.</p>
 
 
 
